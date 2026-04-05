@@ -214,6 +214,7 @@
 - [agnix](https://github.com/agent-sh/agnix) by [agent-sh](https://github.com/agent-sh) - A comprehensive linter for Claude Code agent files. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP, and more. Plugin for all major IDEs included, with auto-fixes.
 - [claude-rules-doctor](https://github.com/nulone/claude-rules-doctor) by [nulone](https://github.com/nulone) - CLI that detects dead `.claude/rules/` files by checking if `paths:` globs actually match files in your repo. Catches silent rule failures where renamed directories or typos in glob patterns cause rules to never apply. Features CI mode (exit 1 on dead rules), JSON output, and verbose mode showing matched files.
 - [ClaudeCTX](https://github.com/foxj77/claudectx) by [John Fox](https://github.com/foxj77) - claudectx lets you switch your entire Claude Code configuration with a single command.
+- [dotforge](https://github.com/luiseiman/dotforge) by [Luis Eiman](https://github.com/luiseiman) - Configuration governance for Claude Code. Bootstrap, audit (0-10 score with security cap), sync, and evolve .claude/ across projects with 15 auto-detected stacks, practices pipeline, and cross-project registry. Zero dependencies.
 
 <br>
 
